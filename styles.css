@@ -376,6 +376,17 @@ figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; font-s
   color: var(--ink);
 }
 
+.rant h4 {
+  font-family: "Oswald", sans-serif;  /* same font as your bigger headings */
+  font-size: 1.1rem;                  /* noticeably smaller than the heading above */
+  font-weight: 600;
+  text-transform: uppercase;          /* all capitals */
+  letter-spacing: 0.08em;             /* a little air between the letters */
+  color: #9b1c1c;                     /* a dark red to echo the box's border */
+  margin-top: 2rem;                   /* space above, to separate it from the paragraph before */
+  margin-bottom: 0.5rem;              /* less space below, so it stays attached to its paragraph */
+}
+
 .entry_content p:first-child {
   margin-top: 0;
 }
